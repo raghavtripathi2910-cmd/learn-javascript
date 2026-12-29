@@ -1,14 +1,8 @@
-let a = 20;
-let b = 10;
-
-console.log("Addition:", a + b);
-console.log("Subtraction:", a - b);
-console.log("Multiplication:", a * b);
-console.log("Division:", a / b);
-console.log("Remainder:", a % b);
-console.log("Power:", a ** b);
-
-let x = 5;
-
-console.log("Increment:", ++x);
-console.log("Decrement:", --x);
+let num1= 20;
+let num2= 10;
+let sum= num1+num2;
+console.log("Sum=",sum);
+console.log("Subtraction=",num1-num2);
+console.log("Multipuly=",num1*num2);
+console.log("Devision=",num1/num2);
+console.log("Modulo=",num1%num2);
