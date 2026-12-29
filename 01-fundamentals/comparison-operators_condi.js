@@ -35,12 +35,12 @@ let a=10;
 let b=30;
 let c=20;
 if((a>b)&(a>c)){
-    console,log(`The gratest value is value of a=${a}`);
+    console.log(`The gratest value is value of a=${a}`);
 }
 else if((a<b)&(b>c)){
-    console,log(`The gratest value is value of b=${b}`);
+    console.log(`The gratest value is value of b=${b}`);
 }
 else{
-    console,log(`The gratest value is value of c=${c}`);
+    console.log(`The gratest value is value of c=${c}`);
 }
     
