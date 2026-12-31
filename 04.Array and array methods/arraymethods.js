@@ -32,3 +32,8 @@ console.log(days.some(day=>day==="Sunday"))
 console.log(days.sort())
 // console.log(days.sort((a, b) => a - b))  working on number for desanding
 console.log(days.sort((a, b) => b.localeCompare(a)))
+
+console.log("\nFlatter.");
+let arr=[1,23,[1,2,[3,4]]];
+console.log(arr.flat());
+console.log(arr.flat(Infinity));
