@@ -3,6 +3,6 @@ let student ={
     "course":"B.C.A.(Hon.)",
     "add":"Nagaradang"}
 
-Object.entries(student).forEach(entry => {
-    console.log(`${entry[0]} : ${entry[1]}`);
+Object.entries(student).forEach(([key,value]) => {
+    console.log(`${key} : ${value}`);
 });
